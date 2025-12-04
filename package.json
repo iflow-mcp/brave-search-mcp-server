@@ -1,5 +1,5 @@
 {
-  "name": "@brave/brave-search-mcp-server",
+  "name": "@iflow-mcp/brave-search-mcp-server",
   "mcpName": "io.github.brave/brave-search-mcp-server",
   "version": "2.0.62",
   "description": "Brave Search MCP Server: web results, images, videos, rich results, AI summaries, and more.",
